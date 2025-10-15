@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Prep Survey</title>
+    <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+    <div class="container">
+        <img src="mossy_creek_logo.svg" alt="Mossy Creek Wealth Health" class="logo">
+        
+        <form id="surveyForm">
+            <h1 class="title">Let's Make Your Review Meeting Count</h1>
+            <p class="subtitle">Take 3 minutes to share what's on your mind—so we can focus your meeting on what matters most to you right now.</p>
+            
+            <!-- Video Embed -->
+            <div class="video-container">
+                <video controls>
+                    <source src="https://content.bombbomb.com/fa57ed40-6506-4848-af1a-fb3ac7a87a59_H264Main.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <p class="body-copy">Your responses help us prepare a personalized agenda around your current priorities, life changes, and planning goals.</p>
+            
+            <!-- Question 1 -->
+            <div class="question-block">
+                <h3 class="question-title">1. Which planning areas would you like to focus on during your review?</h3>
+                <p class="helper-text">Select all that apply</p>
+                <div class="options-two-columns">
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Investment Planning">Investment Planning — portfolio management, asset allocation, investment strategy</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Lifetime Income Planning">Lifetime Income Planning — retirement income streams, annuities, withdrawal strategies</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Tax Planning">Tax Planning — tax-reduction strategies, tax-efficient investments</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Cash Flow Planning">Cash Flow Planning — budgeting, spending plans, cash management</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Banking & Credit Planning">Banking & Credit Planning — banking relationships, credit, lending strategies</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Protection & Insurance Planning">Protection & Insurance Planning — life, disability, asset-protection coverage</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Estate & Legacy Planning">Estate & Legacy Planning — wills, trusts, family values, wealth transfer</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Generational Planning">Generational Planning — multi-generational strategies & family dynamics</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Charitable Planning">Charitable Planning — charitable giving, donor-advised funds, philanthropy</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Real Estate Planning">Real Estate Planning — investment properties, home equity, sale strategies</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="Private Business Planning">Private Business Planning — succession, exit, entity structure</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q1" data-value="No additional topics this time">No additional topics this time</button>
+                </div>
+            </div>
+            
+            <!-- Question 2 -->
+            <div class="question-block">
+                <h3 class="question-title">2. Life changes we should plan around (next 6–12 months)</h3>
+                <p class="helper-text">Select all that apply</p>
+                <div class="options-two-columns">
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="New job or bonus">New job or bonus</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Retirement date change">Retirement date change</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Business sale/exit">Business sale/exit</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Real-estate purchase/sale">Real-estate purchase/sale</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="College funding">College funding</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Caring for a parent">Caring for a parent</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Caring for an adult child">Caring for an adult child</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Marriage/divorce">Marriage/divorce</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="New child/grandchild">New child/grandchild</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Health change">Health change</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Large gift/charitable gift">Large gift/charitable gift</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="Other" data-triggers="q2-other">Other</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q2" data-value="None">None</button>
+                </div>
+                <div id="q2-other-text" class="conditional-text" style="display: none;">
+                    <label class="text-label">Please specify:</label>
+                    <textarea class="text-input" placeholder="Your answer..." rows="3"></textarea>
+                </div>
+            </div>
+            
+            <!-- Question 3 -->
+            <div class="question-block">
+                <h3 class="question-title">3. Would you like us to review any accounts we don't currently manage so everything stays coordinated?</h3>
+                <p class="helper-text">Purely to coordinate your full picture—no changes unless you ask.</p>
+                <div class="options-vertical">
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="Yes" data-triggers="q3-accounts">Yes</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="No">No</button>
+                </div>
+                <div id="q3-accounts-text" class="conditional-text" style="display: none;">
+                    <label class="text-label">Which accounts?</label>
+                    <textarea class="text-input" placeholder="Which accounts? (401(k)/403(b)/457, old IRA, HSA, 529, RSUs/stock plan, annuity, other)" rows="3"></textarea>
+                </div>
+            </div>
+            
+            <!-- Question 4 -->
+            <div class="question-block">
+                <h3 class="question-title">4. Any expected cash inflows/outflows we should allocate thoughtfully?</h3>
+                <p class="helper-text">Select all that apply</p>
+                <div class="options-two-columns">
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Bonus / RSUs / stock options">Bonus / RSUs / stock options</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Inheritance">Inheritance</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Business proceeds">Business proceeds</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Property-sale proceeds">Property-sale proceeds</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Large purchase (car/home/renovation)">Large purchase (car/home/renovation)</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Debt payoff / refinance">Debt payoff / refinance</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Charitable contribution">Charitable contribution</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="RMDs">RMDs</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="Other" data-triggers="q4-other">Other</button>
+                    <button type="button" class="option-button checkbox-button" data-question="q4" data-value="None">None</button>
+                </div>
+                <div id="q4-other-text" class="conditional-text" style="display: none;">
+                    <label class="text-label">Please specify:</label>
+                    <textarea class="text-input" placeholder="Your answer..." rows="3"></textarea>
+                </div>
+            </div>
+            
+            <!-- Question 5 -->
+            <div class="question-block">
+                <h3 class="question-title">5. What would make your upcoming meeting most valuable to you?</h3>
+                <textarea class="text-input long-answer" placeholder="Your answer..." rows="6"></textarea>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="submit-button">Submit</button>
+        </form>
+        
+        <!-- Thank You Page -->
+        <div id="thankYouPage" style="display: none;">
+            <h1 class="thank-you-title">Thank You</h1>
+            <p class="thank-you-message">Thank you for sharing your priorities. We'll review your responses before your upcoming meeting to make sure we focus on your goals and current priorities.</p>
+        </div>
+    </div>
+
+    <script src="script.js?v=1"></script>
+</body>
+</html>
+
